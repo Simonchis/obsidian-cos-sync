@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-cos-sync",
+  "name": "Tencent COS Sync",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "双向同步 Obsidian 笔记到腾讯云 COS，支持版本控制和增量同步",
+  "author": "Simonchis",
+  "authorUrl": "https://github.com/Simonchis",
+  "isDesktopOnly": true
+}

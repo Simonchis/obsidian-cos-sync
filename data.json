@@ -1,0 +1,14 @@
+{
+  "secretId": "",
+  "secretKey": "",
+  "bucket": "",
+  "region": "",
+  "prefix": "obsidian/",
+  "autoSync": false,
+  "syncInterval": 5,
+  "excludePatterns": [".obsidian/**", ".trash/**", ".git/**"],
+  "includeAttachments": true,
+  "deleteRemote": false,
+  "conflictStrategy": "newer",
+  "syncMode": "bidirectional"
+}
